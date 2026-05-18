@@ -1,0 +1,263 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    padding:0 ;
+    color: white;
+    background: url(bureau.jpg);
+}
+.span{
+    color: #f52403;
+}
+#a{
+    rotate: 150px;
+}
+.navs{
+   
+    background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.08),
+    rgba(255, 255, 255, 0.04)
+  );
+  border-radius: 20px;
+}
+img{
+    position: absolute;
+    width: 3em;
+    height: 1em;
+    top: 0;
+    left: 0.5em;
+}
+.logo img{
+    font-size: 25px;
+    top:1.2em;
+    left: 1.5em;
+}
+@media(max-width:680px) {
+    ul{
+        display: flex;
+
+    }
+}
+
+nav{
+    display: flex;
+    backdrop-filter: blur(10px);
+    justify-content: center;
+    gap: 10px;
+    flex-direction: column;
+    padding: 1em;
+    top: 0;
+    margin-left: 3em;
+    margin-top: 0;
+    margin-bottom: 0;
+    position: sticky;
+}
+li{
+    list-style: none;
+    text-decoration: none;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+nav a:focus{
+color: #f52403;
+}
+nav ul{
+    display: flex;
+    gap: 35px;
+    float: right;
+}
+.dis{
+    background: rgb(126, 228, 126);
+    text-align: center;
+    color: white;
+    border: 1px;
+    box-shadow: 5px;
+    height: 2.5em;
+    width: 8em;
+    font-size: 20px;
+    padding: 0.2em;
+    border-radius: 5px;
+    margin-right: 15px;
+    
+}
+select{
+    background: linear-gradient(rgba(0,0,55,0.4)); 
+}
+button{
+    text-decoration: none;
+    text-align: center;
+    border: 1px;
+   border-radius: 5px;
+   height: 2.5em;
+    width: 8em;
+    font-size: 20px;
+    border: none;
+    outline: none;
+    /* margin-left: 55px; */
+   margin-top: 45px;
+}
+.main{
+    margin-left: 55px;
+    margin-top: 75px;
+}
+.p{
+    margin-top: 95px;
+}
+.vide0{
+   content: "";
+   position: absolute;
+   width: 10em;
+   height:1em;
+   background: white;
+   border-radius: 8px;
+    top:18em;
+}
+footer ul li{
+    color: white;
+}
+.cont{
+    background: #f52403;
+    color: white;
+    text-align: center;
+    margin-left: 20px;
+}
+/* section service */
+.pa{
+    margin-top: 25px;
+    color: black;
+}
+h2{
+    color: black;
+}
+.plus{
+    text-align: center;
+    color: white;
+    background:#f52403;
+    height: 35px;
+    width: 180px;
+    border-radius: 10px;
+   margin-top: 0px;
+}
+Ul li{
+    color: black;
+}
+#Services{
+    background: rgb(196, 190, 190);
+}
+h2{
+    color: white;
+}
+button{
+    border: none;
+    outline: none;
+    top: 0;
+}
+.service{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    flex-direction: row;
+    margin-top: 25px;
+}
+.contenu0{
+    margin-left: 120px;
+}
+.image{
+    height: 280px;
+    width: 450px;
+    border-radius: 20px;
+    position: relative;
+    margin-right: 180px;
+   margin-top: 30px;
+}
+.tout{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+.About{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    justify-content: center;
+    gap: 15px;
+    margin-right: 35px;
+}
+.apropos{
+    background: white;
+    color: black;
+    border: 1px solid white;
+    border-radius: 10px;
+    margin-top: 150px;
+    height: 155px;
+    width: 150px;
+    padding: 15px;
+}
+.etoile{
+    color: green;
+}
+.formulaire{
+    border: 1px solid;
+    border-radius: 15px;
+    margin-top: 75px;
+    padding: 15px;
+    color: white;
+    background: linear-gradient(rgba(0,0,0,0.2));
+    margin-right: 155px;
+    width: 450px;
+}
+.envoyer{
+    text-align: center;
+    background: #f52403;
+    color: white;
+}
+textarea{
+    background: linear-gradient(rgba(0,0,0,0.2));
+    color: white;
+}
+input{
+    width: 350px;
+    border: none;
+    height: 20px;
+    background: linear-gradient(rgba(0,0,0,0.2));
+}
+.elt1 h3{
+    margin-left: 155px;
+  }
+  .elt1 img{
+    max-width: 3em;
+    max-height: 1em;
+  }
+/* .footer{
+  padding: 10px;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.08),
+    rgba(255, 255, 255, 0.04)
+  );
+  color: white;
+ text-align: center;
+  z-index: 1000; 
+  width: 100%;
+  border-radius: 25px;
+  margin-top: 55px;
+}   */
+.footer{
+    padding: 10px;
+    background: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.08),
+      rgba(255, 255, 255, 0.04)
+    );
+    color: white;
+    z-index: 1000;
+    display: flex; 
+    gap: 10px;
+    width: 100%;
+    border-radius: 25px;
+    top: 0;
+  } 
